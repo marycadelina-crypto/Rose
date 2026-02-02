@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday My Bby!</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Comic+ Neue&display=swap');
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Pacifico', cursive;
+    background: linear-gradient(135deg, #ffe6f0, #b3d9ff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #fff;
+    text-shadow: 2px 2px 4px #000;
+  }
+
+  h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+      transform: translateY(0); 
+    }
+    40% {
+      transform: translateY(-20px);
+    }
+    60% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .message {
+    max-width: 700px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    text-align: center;
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  /* Heart animation for added effect */
+  .hearts {
+    margin-top: 20px;
+    font-size: 2em;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+  }
+
+  .buttons {
+    margin-top: 30px;
+  }
+
+  .btn {
+    background-color: #ff69b4;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #ff1493;
+  }
+
+</style>
+</head>
+<body>
+
+<h1>🎉 Happy Birthday My Bby! 🎉</h1>
+
+<div class="message">
+  <p>My dearest Bby, I know life's been tough lately, and you're facing so many challenges. I want you to remember that even across the distance, my love and admiration for you are stronger than ever.</p>
+  <p>You are incredibly brave, resilient, and beautiful — inside and out. I see your struggles, and I am here for you, cheering you on every step of the way. You are not alone. You are loved beyond measure, and I believe in you with all my heart.</p>
+  <p>On your special day, I just want you to feel how deeply you are loved, appreciated, and supported. You are my sunshine, my strength, and my everything. No matter how hard life gets, I’ll always be here, holding you close in spirit.</p>
+  <p>Happy birthday, my bby. Keep shining, keep fighting, and never forget how much you mean to me. I can't wait to hold you in my arms someday soon. Until then, this love is yours, forever and always. 💖</p>
+</div>
+
+<div class="hearts">💖💖💖</div>
+
+<div class="buttons">
+  <button class="btn" onclick="alert('Sending you a virtual hug! 🤗')">Send a Hug</button>
+  <button class="btn" onclick="alert('Counting down to our next reunion! ⏳')">Countdown</button>
+</div>
+
+</body>
+</html>
